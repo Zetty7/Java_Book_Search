@@ -1,0 +1,6 @@
+com\h2\HelloController.class
+com\h2\App.class
+com\h2\Dbimport.class
+com\h2\service\BookService.class
+com\h2\entity\Book.class
+com\h2\repository\BookRepository.class
